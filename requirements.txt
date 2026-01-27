@@ -1,0 +1,36 @@
+# ═══════════════════════════════════════════════════════════════════════════════
+# EXPORT MEDIA GROUP v7.0 - TIKTOK ONLY
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# CORE
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# DISCORD BOT
+discord.py>=2.3.0
+
+# TWITCH API
+twitchAPI>=4.0.0
+
+# AI - GEMINI
+google-generativeai>=0.3.0
+
+# VIDEO PROCESSING
+moviepy>=1.0.3
+Pillow>=10.0.0
+yt-dlp>=2024.1.0
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# TIKTOK UPLOAD
+# ═══════════════════════════════════════════════════════════════════════════════
+# Main library - actively maintained, handles all the hard parts
+tiktok-uploader>=1.0.0
+
+# Selenium as fallback
+selenium>=4.15.0
+
+# OPTIONAL (Reddit)
+praw>=7.7.0
+
+# SYSTEM
+psutil>=5.9.0
