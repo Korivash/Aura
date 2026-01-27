@@ -168,7 +168,7 @@ Unlike simple automation tools, AURA has a **persistent memory** that stores lea
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/aura.git
+git clone https://github.com/Korivash/aura.git
 cd aura
 
 # Install dependencies
